@@ -16,7 +16,7 @@
   <a href="#english">English</a>
 </p>
 
-> Trạng thái: đang phát triển, chưa phát hành bản cài công khai. Theo dõi tin phát hành ở [1xag.com/office](https://1xag.com/office).
+> Trạng thái: đã phát hành 1.0.0 cho máy Mac chip Apple. Tải ở [1xag.com/office](https://1xag.com/office) hoặc trang [Releases](https://github.com/xuanhieu/1xAIoffice/releases). Chưa có bản Windows và bản cho Mac chip Intel.
 
 ![Trang chủ 1xAIoffice](assets/trang-chu.png)
 
@@ -46,16 +46,16 @@ mở rộng bằng mẫu, kỹ năng AI và kết nối của riêng mình thay 
 
 ## Chức năng chính
 
-- **Một ứng dụng, nhiều thẻ:** 1xDoc, 1xSheet, 1xSlide trong một cửa sổ; Trang chủ có tài liệu gần đây, tìm không cần gõ dấu, mẫu và Google Drive.
+- **Một ứng dụng, nhiều thẻ:** 1xDoc, 1xSheet, 1xSlide trong một cửa sổ; Trang chủ có tài liệu gần đây, tìm không cần gõ dấu, và mẫu.
 - **Văn bản hành chính theo Nghị định 30/2020/NĐ-CP:** 28 loại văn bản có khung mẫu và khối chữ ký, kiểm thể thức ngay trên thanh bên.
 - **Trợ lý AI do bạn chọn:** khoá API, đăng nhập tài khoản, hoặc AI chạy trong máy (Ollama, LM Studio). Mọi thay đổi do AI đề xuất đều xem trước
   và hoàn tác được trong một bước.
 - **Kết nối MCP:** dùng công cụ từ máy chủ MCP, và cho trợ lý như Claude Desktop làm việc với tài liệu đang mở khi bạn cho phép.
 - **Mẫu mô-đun:** bộ mẫu có sẵn chọn lọc; thả tệp vào thư mục "Mẫu của tôi" hoặc bấm "Lưu thành mẫu" là ứng dụng tự nhận.
 - **Công cụ tiếng Việt:** đọc số và đọc tiền thành chữ, chuyển TCVN3 sang Unicode, chuẩn hoá Unicode, mở CSV không mất số 0 đầu.
-- **Google Drive:** mở và lưu tài liệu trên Drive ngay trong ứng dụng.
 - **Giao diện sáng và tối** đạt chuẩn tương phản WCAG; giao diện tiếng Việt và tiếng Anh.
-- **Riêng tư mặc định:** không quảng cáo, không theo dõi, không gửi gì ra ngoài trừ khi bạn bật.
+- **Riêng tư mặc định:** không quảng cáo, không theo dõi. Mặc định ứng dụng chỉ tự hỏi tin và bản mới, tối đa mỗi ngày một lần, không gửi nội dung tài liệu, tắt
+  được trong Tuỳ chọn.
 
 ![1xDoc](assets/1xdoc.png)
 
@@ -108,8 +108,8 @@ It is part of the [1xAg](https://1xag.com) product family, made by [Pham Xuan Hi
   connections.
 - **Features:** Decree 30/2020 administrative documents built in; AI from your own provider or on-device models (Ollama, LM Studio) with preview and
   one-step undo; MCP connections; modular templates ("My templates" folder, Save as template); Vietnamese number-to-words, TCVN3 to Unicode, safe
-  CSV; Google Drive open and save; light and dark themes; Vietnamese and English interface; no ads, no tracking.
-- **Status:** in development, no public installer yet. Follow releases at [1xag.com/office](https://1xag.com/office).
+  CSV; light and dark themes; Vietnamese and English interface; no ads, no tracking.
+- **Status:** version 1.0.0 is out for Macs with Apple silicon. Download it from [1xag.com/office](https://1xag.com/office) or [Releases](https://github.com/xuanhieu/1xAIoffice/releases). There is no version for Windows or Intel Macs yet.
 - **Contact:** [mail@xuanhieu.org](mailto:mail@xuanhieu.org).
 
 This repository is a showcase; development happens in a separate repository. Built on LibreOffice (MPL-2.0): source for the modified LibreOffice
